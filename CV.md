@@ -102,6 +102,7 @@
             <tfoot></tfoot>
         </table>
         <hr>
+        <section>
         <h3>Employment</h3>
         <table>
             <thead>
@@ -175,8 +176,10 @@
             </tbody>
             
             <tfoot></tfoot>
+            </section>
         </table>
         <hr>
+        <section>
         <h3>Volunteer Work</h3>
         <table>
             <thead>
@@ -217,12 +220,14 @@
             </tr>
            </tbody>
            <tfoot></tfoot>
+        </section>
         </table>
         
        
         
        
         <hr>
+        <section>
         <h3>Achievements, Recognition, Certificates &amp; Awards</h3>
         <ul>
             <li>🏆 Presidents List - Hennepin Technical College </li>
@@ -231,7 +236,9 @@
             <li>🏆 Wordpress Plugins: SEO (Lynda.com)</li>
         </ul>
         <hr>
+    </section>
 
+    <section>
         <h3>Projects</h3>
         <h4><a href="">JFraszRealty</a></h4>
         <p>Start Date: 06/24/22</p>
@@ -247,7 +254,7 @@
         </dl>
         <hr>
         
-   
+    </section>
            
            
 
