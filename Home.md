@@ -68,6 +68,8 @@
         <p>I tutored others in the graphic design program with subjects like Html, Css, Photoshop, illustrator, Indesign, and other classes in the curriculum.</p>
         <h4>Note Taker - <em>Hennepin Technical College,</em><small> 2012 - 2013</small></h4>
         <p>I took notes annonomously for students with disabilities, who were taking the same classes I was in.</p>
- 
+  <footer>
+    &copy;2022 Juliana Snow Dezigns | All Rights Reserved
+</footer>
 </body>
 </html>
