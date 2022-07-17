@@ -15,17 +15,18 @@
     </nav>
 </head>
 <body>
+    <header>
     <h1>Juliana Snow</h1>
         <p><em>Full-Stack <strong>Web Developer</strong>.</em></Full></p>
         <img src="Assets/designerJuliana2-circular.png" alt="image of Juliana Snow" height="250">
         <p>Hello.  My name is Juliana and I am studying web development with a <a href="udemy.com" target="_blank" title="link to Udemy Website">Udemy</a> course entitled <em>The Complete 2022 Web Developer Bootcamp.</em>  This website is meant to reflect what I have learned with the courses I have completed.  I love 💛 hand coding websites.</p>
         <hr>
-    
+    </header>
    
 
     <h3>Education</h3>
         
-            
+            <section>
                 <h4><a href="https://hennepintech.edu/" target="_blank" title="link to Hennepin Technical College Website">Hennepin Technical College</a></h4>
                 <p><em>graduated in 2013 with honors, member of Phi Theta Kappa.</em>- <small>3.8 GPA</small></p>
                 <p>Courses:</p>
@@ -58,7 +59,8 @@
                         <li>Technical Writing</li>
                     </ul><!-- Ends General Courses -->
                 </ul><!-- Embedded list -->
-
+            </section>
+            <section>
                 <h4><a href="udemy.com" target="_blank" title="link to Udemy Website">Udemy</a></h4>
                 <p>The Complete 2022 Web Development Bootcamp - <em>Udemy</em></p>
                 <h4>Topics:</h4>
@@ -71,6 +73,8 @@
                     <li>Creating lists</li>
                     <li>Images &amp Links</li>
                 </ul><!-- Ends Intro to HTML list -->
+            </section>
+            <section>
                 <h5>Classes I have signed-up for:</h5>
                 <ul>
                     <li>The Complete Cybersecurity Course: Hackers Exposed</li>
@@ -79,8 +83,8 @@
                     <li>The Complete Cybersecurity Coursee: End Point Protection!</li>
                 </ul><!-- Ends Classes signed up for list -->
                
-
-
+            </section>
+                <section>
                 <h4>Lynda.com</h4>
                 <p>Lynda.com courses - <em>I received certificates of completion.</em></p>
                 <p>✅ = certificate of completion</p>
@@ -93,33 +97,41 @@
                     <li>Web Fonts First Look</li>
                     <li>Dreamweaver CS5 Essential Training</li>
                 </ol>
-
-               
+            </section>
+               <section>
                 <h4><a href="https://teamtreehouse.com" target="_blank" title="link to Treehouse website">Treehouse</a></h4>
             <ul>
                 <li>Full Stack Web Development track</li>
                 
             </ul><!-- Ends Treehouse Course list -->
-           
+        </section>
+        <section>
             <h4>Other</h4>
                 <ul type="lower-roman">
                     <li>Drawing - <em>self taught, using the "How to draw cool stuff" book series.</em></li>
                     <li>I began a group for web design students to work on a live website, while attending Hennepin Technical College.</li>
                     <li>North Hennepin Technical College: very few beginner web design classes</li>
                 </ul>
+            </section>
             <hr>
-
+            <section>
         <h3>Achievements, Recognition &amp; Awards</h3>
         <ul>
             <li>Presidents List - Hennepin Technical College</li>
             <li>Phi Theta Kappa</li>
         </ul>
+    </section>
         <hr>
+        <section>
     <h3>Employment</h3>
         <p><strong>Peer Tutor</strong> - Hennepin Technical College, <small>circa 2012 - 2013</small></p>
         <p>I tutored others in the graphic design program with subjects like Html, Css, Photoshop, illustrator, Indesign, and other classes in the curriculum.</p>
         <p>Note Taker - Hennepin Technical College,<small> circa 2012 - 2013</small></p>
         <p>I took notes annonomously for students with disabilities, who were taking the same classes I was in.</p>
+    </section>
  <p><a href="#top">Back to Top</a></p>
+ <footer>
+    &copy;2022 Juliana Snow Dezigns | All Rights Reserved
+</footer>
 </body>
 </html>
